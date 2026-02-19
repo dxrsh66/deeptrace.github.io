@@ -1,0 +1,5 @@
+{
+  "name": "DeepTrace",
+  "description": "Enterprise-grade AI deepfake detection and media verification platform featuring dual-stream detection, blockchain authentication, and SOC-style analytics.",
+  "requestFramePermissions": []
+}
